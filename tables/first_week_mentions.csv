@@ -1,0 +1,14 @@
+﻿metric,value
+first_week_answers,618
+first_week_answers_doubao,242
+first_week_answers_deepseek,188
+first_week_answers_qwen,188
+ndr_doubao,28.5
+ndr_deepseek,13.8
+ndr_qwen,44.1
+ndr_overall,28.8
+companies,41
+zero_mention_companies,13
+zero_mention_pct,31.7
+company_median,16.7
+company_mean,31.6

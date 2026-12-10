@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "如果用到了这份数据，请按下面的信息注明出处。"
+type: dataset
+title: "豆包、DeepSeek、千问各信哪些网站？41 家企业 723 条 AI 回答的 GEO 实测（2026）"
+authors:
+  - name: "成序 LOOPFDE"
+    website: "https://loopfde.com"
+date-released: 2026-12-10
+url: "https://loopfde.com/notes/geo-ai-citation-2026"
+repository-code: "https://github.com/aixiaodi1/geo-ai-citation-2026"
+license: CC-BY-4.0
+abstract: "41 家企业、235 道不带企业名的问题在豆包、DeepSeek、千问上的 723 条回答（2026-11-18 至 2026-12-07）：每条回答搜到的网站、网站类型、是否被引用、是否提到企业，以及 853 个网站的分类清单和重算脚本。"
+keywords:
+  - GEO
+  - generative engine optimization
+  - 生成式引擎优化
+  - AI search
+  - citation
+  - Doubao
+  - DeepSeek
+  - Qwen

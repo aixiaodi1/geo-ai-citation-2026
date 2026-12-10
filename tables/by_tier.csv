@@ -1,0 +1,6 @@
+﻿tier,searched_pct_deepseek_qwen,cited_pct_deepseek_qwen,ccr_deepseek_qwen,ccr_deepseek,ccr_qwen,searched_pct_all_doubao,searched_pct_all_deepseek,searched_pct_all_qwen
+A级,24.3,19.5,80.5,79.3,82.1,81.8,26.9,19.0
+B级,71.2,67.1,94.3,94.8,93.8,77.7,80.1,61.6
+实体确权,16.5,12.5,75.6,74.1,81.8,23.0,26.9,6.0
+C级,60.5,54.4,90.0,69.4,96.4,93.8,28.7,90.3
+其他,44.5,35.0,78.6,72.0,85.7,49.1,46.3,38.9

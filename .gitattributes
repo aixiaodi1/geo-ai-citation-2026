@@ -1,0 +1,2 @@
+# CSV 保持原样（UTF-8 带 BOM、CRLF 换行），校验和才对得上
+*.csv -text
